@@ -1,0 +1,8 @@
+C:\Users\matisik-i-a\Desktop\Studs\2026-2027\344\ConsoleMyBank\bin\Debug\ConsoleMyBank.exe.config
+C:\Users\matisik-i-a\Desktop\Studs\2026-2027\344\ConsoleMyBank\bin\Debug\ConsoleMyBank.exe
+C:\Users\matisik-i-a\Desktop\Studs\2026-2027\344\ConsoleMyBank\bin\Debug\ConsoleMyBank.pdb
+C:\Users\matisik-i-a\Desktop\Studs\2026-2027\344\ConsoleMyBank\obj\Debug\ConsoleMyBank.csproj.AssemblyReference.cache
+C:\Users\matisik-i-a\Desktop\Studs\2026-2027\344\ConsoleMyBank\obj\Debug\ConsoleMyBank.csproj.SuggestedBindingRedirects.cache
+C:\Users\matisik-i-a\Desktop\Studs\2026-2027\344\ConsoleMyBank\obj\Debug\ConsoleMyBank.csproj.CoreCompileInputs.cache
+C:\Users\matisik-i-a\Desktop\Studs\2026-2027\344\ConsoleMyBank\obj\Debug\ConsoleMyBank.exe
+C:\Users\matisik-i-a\Desktop\Studs\2026-2027\344\ConsoleMyBank\obj\Debug\ConsoleMyBank.pdb
